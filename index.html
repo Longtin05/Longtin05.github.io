@@ -6,44 +6,265 @@ Gabriella Longtin
 JavaScript Site Demo
 -->
 
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Home</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Home | Gabriella's Coding Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="home-page">
 
   <!-- Navigation -->
   <nav>
-    <button onclick="window.location.href='index.html'" class="active">Home</button>
-    <button onclick="window.location.href='about.html'">About</button>
-    <button onclick="window.location.href='examples.html'">Examples</button>
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="examples.html">Projects</a>
   </nav>
 
-  <!-- Home Page Content -->
+
   <main>
 
-    <div id="home" class="page active">
+    <!-- Welcome Section -->
+    <section class="hero">
 
-    <h1>Gabriella's Portfolios</h1>
+      <div class="hero-text">
 
-    <p>
-        I'm Gabriella Longtin, and this website showcases my
-        progress and work throughout the semester. Here, you'll
-        find a collection of programming assignments, interactive
-        projects, and experiments that demonstrate what I've
-        learned while exploring web development and coding.
-    </p>
+        <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
 
-</div>
+        <h1>Gabriella's Coding Portfolio</h1>
+
+        <p>
+          Hello! I'm Gabriella Longtin, and this website showcases
+          projects and assignments I completed throughout the semester.
+
+          From interactive animations to data-driven websites,
+          these projects represent my exploration of programming,
+          problem-solving, and web development.
+        </p>
+
+        <a href="examples.html" class="main-button">
+          Explore My Projects
+        </a>
+
+      </div>
+
+    </section>
+
+
+    <!-- Skills and Technologies -->
+    <section class="skills-section">
+
+      <h2>Skills & Technologies</h2>
+
+      <p>
+        Throughout the semester, I explored different programming
+        languages, libraries, and tools to create interactive
+        projects and websites.
+      </p>
+
+      <div class="skills-list">
+
+        <span class="skill">HTML</span>
+        <span class="skill">CSS</span>
+        <span class="skill">JavaScript</span>
+        <span class="skill">p5.js</span>
+        <span class="skill">jQuery</span>
+        <span class="skill">Chart.js</span>
+        <span class="skill">APIs</span>
+        <span class="skill">Responsive Design</span>
+
+      </div>
+
+    </section>
+
+
+    <!-- Featured Semester Project -->
+   
+<!-- Featured Semester Project -->
+<section class="featured-section">
+
+  <h2>Featured Project</h2>
+
+  <p>
+    Take a look at my semester project, the main project
+    I developed throughout the course.
+  </p>
+
+  <a href="examples.html#project" class="featured-card">
+
+    <img
+      src="Semester_Project.gif"
+      alt="Preview of After the Upgrade, an interactive website about electronic waste"
+    >
+
+    <div class="featured-info">
+
+      <span class="project-label">SEMESTER PROJECT</span>
+
+      <h3>After the Upgrade</h3>
+
+      <p>
+        An interactive website exploring electronic waste
+        and the lifecycle of technology. Visitors can make
+        decisions about an old device and discover the
+        environmental and social consequences of their choices.
+      </p>
+
+      <span class="card-link">View Project →</span>
+
+    </div>
+
+  </a>
+
+</section>
+
+
+
+    <!-- Other Projects -->
+    <section class="projects-section">
+
+      <h2>Other Projects & Assignments</h2>
+
+      <p>
+        Here are four additional assignments I completed
+        while learning different programming concepts.
+      </p>
+
+
+      <div class="project-grid">
+
+
+        <!-- Assignment 1 -->
+        <a href="examples.html#space-scene" class="project-card">
+
+          <img
+            src="SpaceScene.gif"
+            alt="Animated solar system with orbiting planets"
+          >
+
+          <div class="project-card-info">
+
+            <span class="project-label">ASSIGNMENT 01</span>
+
+            <h3>Space Scene</h3>
+
+            <p>
+              An animated solar system created using classes,
+              objects, and JavaScript.
+            </p>
+
+            <span class="card-link">View Assignment →</span>
+
+          </div>
+
+        </a>
+
+
+        <!-- Assignment 2 -->
+        <a href="examples.html#eyeball-river" class="project-card">
+
+          <img
+            src="Eyeball_River.gif"
+            alt="Animated eyeballs floating on a red river"
+          >
+
+          <div class="project-card-info">
+
+            <span class="project-label">ASSIGNMENT 02</span>
+
+            <h3>Eyeball River</h3>
+
+            <p>
+              An interactive animation using arrays,
+              functions, and mouse interaction.
+            </p>
+
+            <span class="card-link">View Assignment →</span>
+
+          </div>
+
+        </a>
+
+
+        <!-- Assignment 3 -->
+        <a href="examples.html#temperature" class="project-card">
+
+          <img
+            src="Weather_Data_Visual.gif"
+            alt="Interactive temperature forecast chart"
+          >
+
+          <div class="project-card-info">
+
+            <span class="project-label">ASSIGNMENT 03</span>
+
+            <h3>Temperature Forecast</h3>
+
+            <p>
+              An interactive weather visualization using
+              an external API and Chart.js.
+            </p>
+
+            <span class="card-link">View Assignment →</span>
+
+          </div>
+
+        </a>
+
+
+        <!-- Assignment 4 -->
+        <a href="examples.html#after-upgrade" class="project-card">
+
+          <img
+            src="Show_Hide.gif"
+            alt="After the Upgrade website with interactive question cards"
+          >
+
+          <div class="project-card-info">
+
+            <span class="project-label">ASSIGNMENT 04</span>
+
+            <h3>After the Upgrade</h3>
+
+            <p>
+              An informational website featuring interactive
+              question cards and jQuery animations.
+            </p>
+
+            <span class="card-link">View Assignment →</span>
+
+          </div>
+
+        </a>
+
+
+      </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+      <p>Gabriella's Coding Portfolio</p>
+
+      <p>
+        Created as part of my semester coding course.
+      </p>
+
+      <a href="#top">Back to Top ↑</a>
+
+    </footer>
+
 
   </main>
-
-  <script src="script.js"></script>
 
 </body>
 </html>

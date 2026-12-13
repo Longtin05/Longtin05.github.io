@@ -10,23 +10,24 @@ Responsive Web Design
 Transitions & Animations
 */
 
-/* Responsive sizing */
-* 
 
-{
+/* ========================================
+   GENERAL PAGE STYLING
+======================================== */
+
+* {
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
 
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 
-    /* Solid color fallback */
     background-color: #FFCDB2;
-
-    /* Multiple background layers:
-       1. Radial gradient decoration
-       2. Main linear gradient */
 
     background-image:
         radial-gradient(
@@ -40,78 +41,74 @@ body {
             #E5989B
         );
 
-    background-repeat: no-repeat, no-repeat;
-
-    background-position: top right, center;
-
-    background-size: 100% 600px, 100% 100%;
+    background-repeat: no-repeat;
 
     background-attachment: fixed;
 
     color: #6D6875;
 
-    text-align: center;
+    font-size: 16px;
+
+    line-height: 1.7;
 
     margin: 0;
+
     padding: 0;
 
     min-height: 100vh;
 }
 
 
+/* ========================================
+   NAVIGATION
+======================================== */
+
 nav {
 
-    /* Fallback background color */
     background-color: #6D6875;
 
-    /* Gradient navigation background */
     background-image: linear-gradient(
         to right,
         #6D6875,
         #B5838D
     );
 
-    padding: 10px 0;
+    padding: 12px;
 
     display: flex;
 
     justify-content: center;
 
-    gap: 10px;
+    align-items: center;
+
+    gap: 12px;
 
     flex-wrap: wrap;
 }
 
 
-/* Default navigation buttons */
-
-nav button {
-
-    background-color: #6D6875;
+nav a {
 
     color: white;
 
-    border: none;
-
-    padding: 10px 20px;
-
-    cursor: pointer;
+    text-decoration: none;
 
     font-size: 16px;
 
-    border-radius: 5px;
+    font-weight: 600;
 
-     transition:
+    padding: 10px 22px;
+
+    border-radius: 6px;
+
+    transition:
         background-color 0.25s ease,
         color 0.25s ease,
-        transform 0.2s ease,
-        box-shadow 0.2s ease;
+        transform 0.25s ease;
 }
 
 
-/* Navigation hover effect */
-
-nav button:hover {
+nav a:hover {
 
     background-color: #B5838D;
 
@@ -119,96 +116,86 @@ nav button:hover {
 }
 
 
-/* Active page button */
-
-nav button.active {
+nav a.active {
 
     background-color: #E5989B;
 
     color: #2D2530;
 
-transform: translateY(1px);
-
-    box-shadow: inset 0 2px 4px rgba(45, 37, 48, 0.2);
 }
 
 
+/* ========================================
+   MAIN CONTENT
+======================================== */
 
 main {
+
     width: 100%;
-    max-width: 1100px;
+
+    max-width: 1150px;
+
     margin: 0 auto;
-    padding: 30px 20px;
+
+    padding: 35px 25px;
 }
 
 
-/* Page content */
+.page-content {
 
-.page {
+    background-color: rgba(255, 205, 178, 0.9);
 
-    display: none;
-
-    text-align: left;
-
-    padding: 40px;
-
-    /* Background color fallback */
-    background-color: #FFCDB2;
-
-    /* Soft gradient background */
     background-image: linear-gradient(
         135deg,
-        rgba(255, 205, 178, 0.95),
-        rgba(255, 180, 162, 0.95)
+        rgba(255, 205, 178, 0.96),
+        rgba(255, 180, 162, 0.96)
     );
+
+    padding: 35px;
 
     border-radius: 15px;
 
-    box-shadow: 0 5px 15px rgba(109, 104, 117, 0.15);
+    box-shadow:
+        0 5px 18px rgba(109, 104, 117, 0.15);
 }
 
 
-/* Show the active page */
+/* ========================================
+   HEADINGS AND TEXT
+======================================== */
 
-.page.active {
+h1,
+h2,
+h3 {
 
-    display: block;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+
+    color: #6D6875;
+
+    line-height: 1.4;
+
 }
-
 
 
 h1 {
 
-    color: #6D6875;
-
-    font-size: 32px;
+    font-size: 2.5rem;
 
     margin-top: 0;
 
-    padding: 15px;
+    margin-bottom: 20px;
 
-    /* Fallback */
-    background-color: #E5989B;
-
-    /* Gradient heading background */
-    background-image: linear-gradient(
-        to right,
-        #FFB4A2,
-        #E5989B,
-        #B5838D
-    );
-
-    border-radius: 10px;
+    letter-spacing: 0.5px;
 }
 
 
 h2 {
 
-    color: #6D6875;
+    font-size: 1.8rem;
 
-    font-size: 24px;
+    margin-top: 0;
 
-    margin-top: 30px;
+    margin-bottom: 15px;
 
     padding-bottom: 8px;
 
@@ -216,88 +203,469 @@ h2 {
 }
 
 
+h3 {
+
+    font-size: 1.25rem;
+
+    margin-top: 25px;
+
+    margin-bottom: 8px;
+}
+
 
 p {
 
     color: #6D6875;
 
-    font-size: 16px;
+    font-size: 1rem;
 
-    line-height: 1.6;
+    line-height: 1.8;
+
+    max-width: 75ch;
+
 }
 
 
+.eyebrow {
+
+    color: #B5838D;
+
+    font-size: 0.85rem;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+
+/* ========================================
+   GENERAL SECTIONS
+======================================== */
 
 section {
 
-    /* Fallback background */
     background-color: #FFB4A2;
 
-    /* Gradient background */
     background-image: linear-gradient(
         to bottom right,
+        rgba(255, 205, 178, 0.9),
+        rgba(229, 152, 155, 0.85)
+    );
+
+    padding: 25px;
+
+    margin-bottom: 30px;
+
+    border-radius: 12px;
+}
+
+
+/* ========================================
+   HOMEPAGE HERO SECTION
+======================================== */
+
+.hero {
+
+    background-color: #FFCDB2;
+
+    background-image: linear-gradient(
+        135deg,
+        #FFCDB2,
         #FFB4A2,
         #E5989B
     );
 
-    padding: 20px;
+    padding: 55px 45px;
 
-    margin-bottom: 25px;
+    min-height: 280px;
 
-    border-radius: 10px;
+    display: flex;
 
-    /* Background positioning and clipping */
-    background-origin: padding-box;
+    align-items: center;
 
-    background-clip: padding-box;
+    border-radius: 15px;
+
 }
 
 
+.hero-text {
 
-img {
+    max-width: 750px;
 
-    max-width: 100%;
+}
 
-    height: auto;
+
+.hero h1 {
+
+    font-size: 2.8rem;
+
+    margin-bottom: 15px;
+
+}
+
+
+.hero p {
+
+    font-size: 1.05rem;
+
+}
+
+
+/* ========================================
+   BUTTONS AND LINKS
+======================================== */
+
+.main-button {
+
+    display: inline-block;
+
+    background-color: #6D6875;
+
+    color: white;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    padding: 12px 22px;
+
+    margin-top: 15px;
+
+    border-radius: 7px;
+
+    transition:
+        background-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.main-button:hover {
+
+    background-color: #B5838D;
+
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 5px 12px rgba(109, 104, 117, 0.2);
+
+}
+
+
+/* ========================================
+   SKILLS AND TECHNOLOGY BADGES
+======================================== */
+
+.skills-section {
+
+    text-align: center;
+
+}
+
+
+.skills-section > p {
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+
+.skills-list {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 20px;
+
+}
+
+
+.skill {
+
+    display: inline-block;
+
+    background-color: #6D6875;
+
+    color: white;
+
+    padding: 7px 15px;
+
+    border-radius: 20px;
+
+    font-size: 0.9rem;
+
+    font-weight: 600;
+
+}
+
+
+/* ========================================
+   FEATURED PROJECT
+======================================== */
+
+.featured-card {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    background-color: rgba(255, 205, 178, 0.8);
+
+    border: 2px solid #B5838D;
+
+    border-radius: 12px;
+
+    padding: 20px;
+
+    text-decoration: none;
+
+    color: #6D6875;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.featured-card:hover {
+
+    transform: translateY(-4px);
+
+    box-shadow:
+        0 8px 18px rgba(109, 104, 117, 0.2);
+
+}
+
+
+.featured-card img {
+
+    width: 45%;
+
+    height: 250px;
+
+    object-fit: cover;
 
     border-radius: 8px;
 
     border: 3px solid #B5838D;
 
-    background-color: #FFCDB2;
 }
 
+
+.featured-info {
+
+    flex: 1;
+
+}
+
+
+.featured-info h3 {
+
+    font-size: 1.7rem;
+
+    margin-top: 8px;
+
+}
+
+
+.featured-info p {
+
+    font-size: 0.95rem;
+
+}
+
+
+/* ========================================
+   PROJECT LABELS
+======================================== */
+
+.project-label {
+
+    display: inline-block;
+
+    background-color: #B5838D;
+
+    color: white;
+
+    padding: 5px 12px;
+
+    border-radius: 5px;
+
+    font-size: 0.75rem;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 10px;
+
+}
+
+
+/* ========================================
+   PROJECT GRID
+======================================== */
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 22px;
+
+    margin-top: 25px;
+
+}
+
+
+.project-card {
+
+    display: flex;
+
+    flex-direction: column;
+
+    background-color: rgba(255, 205, 178, 0.8);
+
+    border: 2px solid #B5838D;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    text-decoration: none;
+
+    color: #6D6875;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
+}
+
+
+.project-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 18px rgba(109, 104, 117, 0.2);
+
+}
+
+
+.project-card img {
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    display: block;
+
+    margin: 0;
+
+    border: none;
+
+    border-radius: 0;
+
+}
+
+
+.project-card-info {
+
+    padding: 18px;
+
+    flex: 1;
+
+}
+
+
+.project-card-info h3 {
+
+    font-size: 1.3rem;
+
+    margin-top: 8px;
+
+}
+
+
+.project-card-info p {
+
+    font-size: 0.9rem;
+
+    line-height: 1.6;
+
+}
+
+
+.card-link {
+
+    display: inline-block;
+
+    color: #6D6875;
+
+    font-weight: bold;
+
+    margin-top: 8px;
+
+}
+
+
+/* ========================================
+   PROJECT DETAILS PAGE
+======================================== */
+
+.projects-intro {
+
+    text-align: center;
+
+}
+
+
+.projects-intro > p {
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
 
 
 .innerPageLinks {
 
-    /* Fallback */
-    background-color: #FFB4A2;
-
-    /* Gradient background */
-    background-image: linear-gradient(
-        to right,
-        #FFB4A2,
-        #E5989B
-    );
-
-    padding: 15px;
-
-    margin: 20px 0;
-
-    border-radius: 8px;
-
     display: flex;
-
-    gap: 20px;
 
     justify-content: center;
 
     flex-wrap: wrap;
+
+    gap: 12px;
+
+    background-color: rgba(181, 131, 141, 0.25);
+
+    padding: 15px;
+
+    margin-top: 25px;
+
+    border-radius: 8px;
+
 }
 
-
-/* Inner page links */
 
 .innerPageLinks a {
 
@@ -307,330 +675,482 @@ img {
 
     font-weight: bold;
 
-    padding: 8px 12px;
+    padding: 8px 13px;
 
     border-radius: 5px;
 
     transition:
-        background-color 0.3s ease,
-        color 0.3s ease;
+        background-color 0.25s ease,
+        color 0.25s ease;
+
 }
 
-
-/* Inner page link hover */
 
 .innerPageLinks a:hover {
 
     background-color: #B5838D;
 
     color: white;
-}
-
-
-
-@media screen and (max-width: 600px) {
-
-    main {
-
-        padding: 15px 10px;
-    }
-
-    .page {
-
-        padding: 20px;
-    }
-
-    h1 {
-
-        font-size: 26px;
-    }
-
-    h2 {
-
-        font-size: 21px;
-    }
-
-    nav button {
-
-        padding: 10px 15px;
-
-        font-size: 14px;
-    }
-
-    .innerPageLinks {
-
-        gap: 5px;
-    }
-}
-
-
-body {
-
-    /* Main body font */
-    font-family: Arial, Helvetica, sans-serif;
-
-    /* Default text size */
-    font-size: 16px;
-
-    /* Comfortable paragraph spacing */
-    line-height: 1.7;
-
-    /* Default text color */
-    color: #6D6875;
 
 }
 
 
+/* Individual project sections */
 
-h1 {
+.portfolio-project {
 
-    /* Heading font */
-    font-family: "Trebuchet MS", Arial, sans-serif;
-
-    /* Large heading size */
-    font-size: 2.2rem;
-
-    /* Bold heading */
-    font-weight: 700;
-
-    /* Heading color */
-    color: #6D6875;
-
-    /* Slightly spaced letters */
-    letter-spacing: 1px;
-
-    /* Capitalization */
-    text-transform: none;
-
-    /* Line spacing */
-    line-height: 1.3;
-
-    /* Remove default top spacing */
-    margin-top: 0;
-
-}
-
-
-
-h2 {
-
-    font-family: "Trebuchet MS", Arial, sans-serif;
-
-    font-size: 1.6rem;
-
-    font-weight: 600;
-
-    color: #6D6875;
-
-    letter-spacing: 0.5px;
-
-    line-height: 1.4;
-
-}
-
-
-p {
-
-    font-family: Arial, Helvetica, sans-serif;
-
-    font-size: 1rem;
-
-    font-weight: 400;
-
-    line-height: 1.8;
-
-    color: #6D6875;
-
-    /* Improves paragraph readability */
-    max-width: 75ch;
-
-}
-
-
-nav button {
-
-    font-family: Arial, Helvetica, sans-serif;
-
-    font-size: 1rem;
-
-    font-weight: 600;
-
-    letter-spacing: 0.3px;
-
-    text-transform: none;
-
-}
-
-
-.innerPageLinks a {
-
-    font-family: Arial, Helvetica, sans-serif;
-
-    font-size: 0.95rem;
-
-    font-weight: 600;
-
-    letter-spacing: 0.3px;
-
-    text-decoration: none;
-
-}
-
-
-img {
-
-    display: block;
-
-    margin: 15px auto;
-
-}
-
-
-/* Responsive layout for smaller screens */
-@media screen and (max-width: 600px) {
-
-    main {
-        padding: 15px 10px;
-    }
-
-    .page {
-        padding: 16px;
-        border-radius: 10px;
-    }
-
-    section {
-        padding: 12px;
-    }
-
-    h1 {
-        font-size: 1.7rem;
-        letter-spacing: 0.5px;
-        padding: 10px;
-    }
-
-    h2 {
-        font-size: 1.35rem;
-    }
-
-    p {
-        font-size: 0.95rem;
-        line-height: 1.7;
-    }
-
-    nav {
-        gap: 6px;
-        padding: 8px;
-    }
-
-    nav button {
-        padding: 10px 12px;
-        font-size: 0.9rem;
-    }
-
-    .innerPageLinks {
-        gap: 5px;
-        padding: 10px;
-    }
-
-    .innerPageLinks a {
-        padding: 8px;
-    }
-}
-
-
-/* Flexible media */
-img,
-video,
-canvas {
-    max-width: 100%;
-    height: auto;
-}
-
-/* Keep images centered */
-img {
-    display: block;
-    margin: 15px auto;
-}
-
-/* Flexible content panels */
-.page,
-section {
-    min-width: 0;
-    max-width: 100%;
-}
-
-/* Transition effect for content sections */
-section {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-/* Lift the section when hovered */
-section:hover {
-    transform: translateY(-4px);
-
-    box-shadow: 0 8px 18px rgba(109, 104, 117, 0.2);
-}
-
-/* Page entrance animation */
-@keyframes pageFadeIn {
-    0% {
-        opacity: 0;
-        transform: translateY(15px);
-    }
-
-    100% {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-/* Apply animation to the active page */
-.page.active {
-    animation: pageFadeIn 0.6s ease-out;
-}
-
-/* Image transition */
-img {
-    transition:
-        transform 0.3s ease,
-        box-shadow 0.3s ease;
-}
-
-/* Image hover effect */
-img:hover {
-    transform: scale(1.03);
-
-    box-shadow: 0 6px 15px rgba(109, 104, 117, 0.25);
-}
-
-```css
-/* Individual assignment sections */
-
-#assignments section {
-    background-color: rgba(255, 205, 178, 0.65);
+    background-color: rgba(255, 205, 178, 0.7);
 
     background-image: linear-gradient(
         to bottom right,
-        rgba(255, 205, 178, 0.8),
+        rgba(255, 205, 178, 0.85),
         rgba(255, 180, 162, 0.8)
     );
 
     border: 2px solid #B5838D;
 
-    padding: 20px;
+    padding: 25px;
 
     margin: 25px 0;
 
-    border-radius: 10px;
+    border-radius: 12px;
+
+    scroll-margin-top: 20px;
+
 }
 
-/* Assignment images */
 
-#assignments img {
+.portfolio-project h2 {
+
+    margin-top: 5px;
+
+}
+
+
+.portfolio-project h3 {
+
+    border-left: 4px solid #B5838D;
+
+    padding-left: 10px;
+
+}
+
+
+.portfolio-project p {
+
+    margin-bottom: 15px;
+
+}
+
+
+/* Project screenshots */
+
+.project-image {
+
+    display: block;
+
     width: 100%;
-    max-width: 800px;
+
+    max-width: 850px;
+
     height: auto;
+
+    margin: 20px auto;
+
+    border: 3px solid #B5838D;
+
+    border-radius: 9px;
+
+    background-color: #FFCDB2;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+
 }
-```
+
+
+.project-image:hover {
+
+    transform: scale(1.01);
+
+    box-shadow:
+        0 5px 15px rgba(109, 104, 117, 0.2);
+
+}
+
+
+.project-note {
+
+    font-size: 0.9rem;
+
+    font-style: italic;
+
+    margin-top: 25px;
+
+}
+
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-intro {
+
+    background-image: linear-gradient(
+        135deg,
+        #FFCDB2,
+        #FFB4A2
+    );
+
+}
+
+
+.about-list {
+
+    color: #6D6875;
+
+    line-height: 2;
+
+    padding-left: 25px;
+
+}
+
+
+.about-list li {
+
+    margin-bottom: 8px;
+
+}
+
+
+.about-ending {
+
+    text-align: center;
+
+}
+
+
+.about-ending p {
+
+    margin-left: auto;
+
+    margin-right: auto;
+
+}
+
+
+/* ========================================
+   IMAGES
+======================================== */
+
+img {
+
+    max-width: 100%;
+
+    height: auto;
+
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+footer {
+
+    background-image: linear-gradient(
+        to right,
+        #6D6875,
+        #B5838D
+    );
+
+    color: white;
+
+    text-align: center;
+
+    padding: 22px;
+
+    margin-top: 35px;
+
+    border-radius: 10px;
+
+}
+
+
+footer p {
+
+    color: white;
+
+    margin: 5px auto;
+
+    font-size: 0.9rem;
+
+}
+
+
+footer a {
+
+    display: inline-block;
+
+    color: white;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+    margin-top: 10px;
+
+}
+
+
+footer a:hover {
+
+    text-decoration: underline;
+
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 750px) {
+
+    main {
+
+        padding: 20px 15px;
+
+    }
+
+
+    .page-content {
+
+        padding: 20px;
+
+    }
+
+
+    .hero {
+
+        padding: 35px 25px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+
+    .featured-card {
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+    }
+
+
+    .featured-card img {
+
+        width: 100%;
+
+        height: auto;
+
+        max-height: 300px;
+
+    }
+
+
+    .project-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .project-card img {
+
+        height: 220px;
+
+    }
+
+}
+
+
+@media screen and (max-width: 500px) {
+
+    body {
+
+        font-size: 15px;
+
+    }
+
+
+    nav {
+
+        gap: 5px;
+
+        padding: 10px 5px;
+
+    }
+
+
+    nav a {
+
+        padding: 9px 13px;
+
+        font-size: 0.9rem;
+
+    }
+
+
+    main {
+
+        padding: 15px 10px;
+
+    }
+
+
+    .page-content {
+
+        padding: 15px;
+
+        border-radius: 10px;
+
+    }
+
+
+    .hero {
+
+        padding: 30px 20px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 1.8rem;
+
+    }
+
+
+    h2 {
+
+        font-size: 1.5rem;
+
+    }
+
+
+    h3 {
+
+        font-size: 1.1rem;
+
+    }
+
+
+    section {
+
+        padding: 18px;
+
+        margin-bottom: 20px;
+
+    }
+
+
+    .portfolio-project {
+
+        padding: 15px;
+
+    }
+
+
+    .skills-list {
+
+        gap: 7px;
+
+    }
+
+
+    .skill {
+
+        font-size: 0.8rem;
+
+        padding: 6px 11px;
+
+    }
+
+
+    .innerPageLinks {
+
+        gap: 5px;
+
+        padding: 10px;
+
+    }
+
+
+    .innerPageLinks a {
+
+        font-size: 0.85rem;
+
+        padding: 7px 9px;
+
+    }
+
+}
+
+
+
+/* HOME PAGE - POLKA DOTS */
+body.home-page {
+    background-color: #FFCDB2;
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(181, 131, 141, 0.35) 2px,
+            transparent 2.5px
+        ),
+        linear-gradient(to bottom, #FFCDB2, #E5989B);
+    background-size: 28px 28px, 100% 100%;
+    background-attachment: fixed;
+    background-repeat: repeat, no-repeat;
+}
+
+/* ABOUT PAGE - ORGANIC WAVY LINES */
+body.about-page {
+    background-color: #FFCDB2;
+    background-image:
+        repeating-radial-gradient(
+            ellipse at 0 0,
+            transparent 0 18px,
+            rgba(181, 131, 141, 0.12) 19px 20px,
+            transparent 21px 38px
+        ),
+        linear-gradient(to bottom, #FFCDB2, #E5989B);
+    background-attachment: fixed;
+}
+
+/* PROJECTS PAGE - SPARKLE STARS */
+body.projects-page {
+    background-color: #FFCDB2;
+    background-image:
+        radial-gradient(
+            circle,
+            rgba(181, 131, 141, 0.5) 2px,
+            transparent 3px
+        ),
+        radial-gradient(
+            circle,
+            rgba(255, 255, 255, 0.8) 3px,
+            transparent 4px
+        ),
+        linear-gradient(to bottom, #FFCDB2, #E5989B);
+    background-size: 65px 65px, 95px 95px, 100% 100%;
+    background-position: 0 0, 30px 35px, center;
+    background-attachment: fixed;
+    background-repeat: repeat, repeat, no-repeat;
+}

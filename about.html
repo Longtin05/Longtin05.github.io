@@ -4,59 +4,153 @@ JavaScript Site Demo/ Portfolio
 Gabriella Longtin
 10/26/2026
 
-credits or additional comments
 -->
 
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About | Gabriella's Coding Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<body class="about-page">
 
   <!-- Navigation -->
   <nav>
-    <button onclick="window.location.href='index.html'">Home</button>
-    <button onclick="window.location.href='about.html'" class="active">About</button>
-    <button onclick="window.location.href='examples.html'">Examples</button>
+    <a href="index.html">Home</a>
+    <a href="about.html" class="active">About</a>
+    <a href="examples.html">Projects</a>
   </nav>
 
-  <!-- About Page Content -->
+
   <main>
 
-    <div class="page active">
+    <div class="page-content">
 
-      <h1>About</h1>
+      <!-- Introduction -->
+      <section class="about-intro">
 
-      <p>
-        lorem ipsum dolor sit amet consectetur adipiscing elit
-        fugiat molestias provident occaecat accusamus occaecat
-        ut eos dolores quo aliquip sint voluptatum quis cupiditate
-        dolore facere in culpa fugiat est lorem similique praesentium
-        nulla distinctio dolorem fuga proident duis dignissimos
-        cum quos ut molestias enim in deleniti ducimus et sit
-        id facilis harum assumenda ducimus maxime omnis sint
-        ducimus eum mollitia ea cillum proident commodo eiusmod
-        omnis voluptate cillum et sint ipsum ut consequat in ea
-        velit accusamus optio exercitation voluptas sit quibusdam
-        culpa iusto fugiat ad quibusdam officia est officia
-        mollitia dolor laborum assumenda quibusdam aute officia
-        dolores sit et dolorem omnis sit repellendus odio officia
-        officia proident aliquip imperdiet reprehenderit elit
-        dolorem assumenda autem laborum est reprehenderit cum
-        id mollitia voluptatum est similique praesentium lorem
-        corrupti sunt id soluta
-      </p>
+        <p class="eyebrow">A LITTLE ABOUT ME</p>
+
+        <h1>About This Portfolio</h1>
+
+        <p>
+          I'm Gabriella Longtin, and this portfolio was created
+          to showcase the work I completed throughout my coding
+          course this semester.
+        </p>
+
+        <p>
+          During this course, I explored programming concepts
+          and learned how to use different coding languages
+          and libraries to create interactive experiences.
+          My assignments gave me opportunities to experiment
+          with animation, object-oriented programming,
+          data visualization, and web development.
+        </p>
+
+        <p>
+          I used this portfolio to collect some of my favorite
+          projects and document the different techniques and
+          problem-solving approaches I learned along the way.
+        </p>
+
+      </section>
+
+
+      <!-- What I Learned -->
+      <section>
+
+        <h2>What I Learned</h2>
+
+        <p>
+          Throughout the semester, I worked with several
+          programming concepts and techniques, including:
+        </p>
+
+        <ul class="about-list">
+
+          <li>Using HTML to structure website content.</li>
+
+          <li>Using CSS to style websites and create responsive layouts.</li>
+
+          <li>Using JavaScript to create interactive elements and animations.</li>
+
+          <li>Working with classes, objects, arrays, and functions.</li>
+
+          <li>Retrieving information from external APIs.</li>
+
+          <li>Displaying information through data visualizations.</li>
+
+          <li>Using jQuery to create interactive website elements.</li>
+
+        </ul>
+
+      </section>
+
+
+      <!-- Technologies -->
+      <section>
+
+        <h2>Technologies I've Used</h2>
+
+        <div class="skills-list">
+
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">p5.js</span>
+          <span class="skill">jQuery</span>
+          <span class="skill">Chart.js</span>
+          <span class="skill">National Weather Service API</span>
+
+        </div>
+
+      </section>
+
+
+      <!-- Portfolio Purpose -->
+      <section class="about-ending">
+
+        <h2>About This Website</h2>
+
+        <p>
+          This website serves as a collection of my semester
+          projects and assignments. Each project includes
+          screenshots, descriptions, and information about
+          the programming concepts and technologies used
+          to complete it.
+        </p>
+
+        <a href="examples.html" class="main-button">
+          Explore My Work
+        </a>
+
+      </section>
+
 
     </div>
 
-  </main>
 
-  <script src="script.js"></script>
+    <!-- Footer -->
+    <footer>
+
+      <p>Gabriella's Coding Portfolio</p>
+
+      <p>Created as part of my semester coding course.</p>
+
+      <a href="#top">Back to Top ↑</a>
+
+    </footer>
+
+  </main>
 
 </body>
 </html>
